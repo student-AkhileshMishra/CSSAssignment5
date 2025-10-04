@@ -1,0 +1,246 @@
+body{
+    height: 100vh;
+    background-color: yellow;
+}
+h1{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 25px;
+}
+.header{
+    display: flex;
+}
+.i1{
+    height: 100px;
+    width: 100px;
+    background-color: teal;
+    position: relative;
+    left: 500px;
+    animation-name: skew;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.h1{
+    margin-top: 70px;
+    position: relative;
+    left: 400px;
+}
+.i2{
+    height: 100px;
+    width: 100px;
+    background-color: teal;
+    position: relative;
+    left: 578px;
+    animation-name: skew;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.i3{
+    height: 100px;
+    width: 100px;
+    background-color: teal;
+    position: relative;
+    left: 650px;
+    animation-name: skew;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes skew {
+    0%{
+        transform: skewX(20deg);
+    }
+    50%{
+        transform: skewX(-20deg);
+    }
+    100%{
+        transform: skewX(20deg);
+    }
+}
+.header1{
+    display: flex;
+}
+.it1{
+    height: 100px;
+    width: 100px;
+    background-color:darkslategray ;
+    position: relative;
+    left: 500px;
+    animation-name: skew1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.it2{
+    height: 100px;
+    width: 100px;
+    background-color:darkslategray ;
+    position: relative;
+    left: 578px;
+    animation-name: skew1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.it3{
+    height: 100px;
+    width: 100px;
+    background-color:darkslategray ;
+    position: relative;
+    left: 650px;
+    animation-name: skew1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.h2{
+    margin-top: 70px;
+    position: relative;
+    left: 400px;
+}
+@keyframes skew1 {
+    0%{
+        transform: skewY(30deg);
+    }
+    50%{
+        transform: skewY(-30deg);
+    }
+    100%{
+        transform: skewY(30deg);
+}
+}
+.header2{
+    display: flex;
+}
+.ite1{
+    height: 100px;
+    width: 100px;
+    background-color:teal;
+    position: relative;
+    left: 500px;
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+.ite2{
+    height: 100px;
+    width: 100px;
+    background-color:teal;
+    position: relative;
+    left: 578px;
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+.ite3{
+    height: 100px;
+    width: 100px;
+    background-color:teal;
+    position: relative;
+    left: 650px;
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+.h3{
+    margin-top: 70px;
+    position: relative;
+    left: 400px;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.header3{
+    display: flex;
+}
+.item1{
+    height: 100px;
+    width: 100px;
+    background-color:skyblue;
+    position: relative;
+    left: 500px;
+    animation-name: scale;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    border: 1px solid blue;
+}
+.item2{
+    height: 100px;
+    width: 100px;
+    background-color:brown;
+    position: relative;
+    left: 578px;
+    animation-name: scale1;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    border: 1px solid blue;
+}
+.item3{
+    height: 100px;
+    width: 100px;
+    background-color:green;
+    position: relative;
+    left: 650px;
+    animation-name: rotate1;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.h3{
+    margin-top: 70px;
+    position: relative;
+    left: 400px;
+}
+@keyframes scale{
+    0%{
+        transform: scaleY(1.0);
+
+    }
+    50%{
+        transform: scaleY(0.5);
+
+    }
+    100%{
+        transform: scaleY(1.0);
+    }
+}
+@keyframes scale1{
+    0%{
+        transform: scalex(1.0);
+
+    }
+    50%{
+        transform: scaleX(0.5);
+
+    }
+    100%{
+        transform: scaleX(1.0);
+    }
+}
+@keyframes rotate1 {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(90deg);
+    }
+}
+a{
+    font-size: xx-large;
+    position: relative;
+    left: 578px;
+}
+

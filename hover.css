@@ -1,0 +1,121 @@
+body{
+    background-color: yellow;
+    height: 120vh;
+}
+h1{
+    margin-top: 25px;
+    margin-left: 450px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+}
+.i1{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    position: relative;
+    left: -200px;
+    transform-origin: left;
+    transition: 2s;
+}
+.i1:hover{
+    transform: scalex(2.5);
+}
+.h1{
+    position: relative;
+    left: -210px;
+}
+.main1{
+    display: flex;
+}
+.i2{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    margin-left: 493px;
+    margin-top: 10px;
+    transition: 2s;
+}
+.i2:hover{
+    height: 200px;
+    width: 200px;
+}
+.h2{
+    position: relative;
+    left: 480px;
+}
+.main2{
+    display: flex;
+    justify-content: center;
+}
+.i3{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    position: relative;
+    left: -200px;
+    margin-top: 10px;
+    transform-origin: left;
+    transition: 2s;
+}
+.i3:hover{
+    transform: scaleX(2.5);
+}
+.h3{
+    position: relative;
+    left: -210px;
+}
+.main3{
+    display: flex;
+    justify-content: center;
+}
+.i4{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    position: relative;
+    left: -200px;
+    margin-top: 10px;
+}
+.h4{
+    position: relative;
+    left: -210px;
+}
+.main4{
+    display: flex;
+    justify-content: center;
+}
+.i5{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    position: relative;
+    left: -200px;
+    margin-top: 10px;
+}
+.h5{
+    position: relative;
+    left: -210px;
+}
+.main5{
+    display: flex;
+    justify-content: center;
+}
+.i6{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    position: relative;
+    left: -200px;
+    margin-top: 10px;
+}
+.h6{
+    position: relative;
+    left: -210px;
+}
+a{
+    font-size: x-large;
+    position: relative;
+    left: 525px;
+}
